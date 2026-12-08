@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order · Beeroh Cakes & Surprise</title>
+<meta name="description" content="Order a cake, pastries or small chops from Beeroh Cakes & Surprise on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
+    <nav class="links" aria-label="Main"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html" class="on" aria-current="page">Order</a></nav>
+    <a class="btn btn-dark" href="order.html">Order</a>
+  </div>
+  <nav class="mnav" aria-label="Pages"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html" class="on" aria-current="page">Order</a></nav>
+</header>
+<main>
+<section class="band order" id="order">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">How to order</span>
+      <h2>Three steps</h2>
+      <ol class="steps">
+        <li><span class="n">i.</span><div><h3>Send the details</h3><p>Date, number of guests, flavour, and a theme or reference photo.</p></div></li>
+        <li><span class="n">ii.</span><div><h3>Agree the design</h3><p>Size, finish and price are confirmed before your date is booked.</p></div></li>
+        <li><span class="n">iii.</span><div><h3>Collect</h3><p>Pickup in Osogbo; ask about delivery. Book tiered cakes early.</p></div></li>
+      </ol>
+    </div>
+    <form class="form" id="f" novalidate>
+      <h3>Start an order</h3>
+      <p class="sub">Opens WhatsApp with your message filled in.</p>
+      <div class="row">
+        <label for="nm">Name<input id="nm" placeholder="Aisha"></label>
+        <label for="dt">Date needed<input id="dt" type="date"></label>
+      </div>
+      <div class="row">
+        <label for="it">Order<select id="it"><option>Birthday cake</option><option>Tiered or wedding cake</option><option>Themed or custom cake</option><option>Pastries</option><option>Milky doughnuts</option><option>Cupcakes</option><option>Chin chin</option><option>Small chops tray</option><option>Surprise package</option></select></label>
+        <label for="ppl">Guests<input id="ppl" inputmode="numeric" placeholder="30"></label>
+      </div>
+      <label for="msg">Details<textarea id="msg" placeholder="Flavour, colours, theme, name on the cake"></textarea></label>
+      <a class="btn btn-dark" id="send" href="https://wa.me/2348119858053" target="_blank" rel="noopener">Send on WhatsApp</a>
+      <p class="small">Or call 0811 985 8053</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.jpg" alt="" loading="lazy"><span>Beeroh Cakes &amp; Surprise</span></a>
+    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
+    <span>Osogbo, Osun State &middot; &copy; <span id="yr"></span></span>
+  </div>
+</footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" type="button" aria-label="Close">&times;</button><button class="lp" type="button" aria-label="Previous photo">&#8249;</button><img alt=""><p></p><button class="ln" type="button" aria-label="Next photo">&#8250;</button></div>
+<script src="js/site.js"></script>
+</body>
+</html>
