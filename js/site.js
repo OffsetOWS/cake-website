@@ -81,4 +81,11 @@
     lb.addEventListener('click',e=>{if(e.target===lb)close();});
     document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
   }
+
+  // Load the remaining background photos once the page has shown, and warm up other pages on hover or touch
+  const later=()=>document.querySelectorAll('img[data-src]').forEach(i=>{i.src=i.dataset.src;i.removeAttribute('data-src');});
+  if(document.readyState==='complete')later();else addEventListener('load',later);
+  const seen=new Set();
+  const warm=e=>{const a=e.target.closest&&e.target.closest('a[href$=".html"]');if(!a||seen.has(a.href)||a.href===location.href.split(/[?#]/)[0])return;seen.add(a.href);const l=document.createElement('link');l.rel='prefetch';l.href=a.href;document.head.appendChild(l);};
+  document.addEventListener('pointerover',warm,{passive:true});document.addEventListener('touchstart',warm,{passive:true});
 }
