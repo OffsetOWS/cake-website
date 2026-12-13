@@ -138,7 +138,13 @@ h3 { font-size: 32px; }
   align-items: center;
   gap: clamp(32px, 6vw, 96px);
 }
-.hero h1 { font-size: clamp(64px, 7.45vw, 118px); }
+.hero h1 {
+  font-family: "Fraunces", var(--serif);
+  font-size: clamp(53px, 6.9vw, 102px);
+  font-variation-settings: "opsz" 42;
+  line-height: 1.02;
+  letter-spacing: -.065em;
+}
 .hero h1 em {
   display: block;
   color: var(--accent);
@@ -367,7 +373,7 @@ footer nav a:hover { text-decoration: underline; }
   .links { grid-area: links; justify-content: flex-start; gap: clamp(16px, 5vw, 35px); }
   .hero { padding-top: 34px; }
   .hero-layout { grid-template-columns: minmax(0, 1fr); gap: 27px; }
-  .hero h1 { font-size: clamp(61px, 12vw, 88px); }
+  .hero h1 { font-size: clamp(46px, 10.6vw, 82px); }
   .hero p { margin: 16px 0 21px; }
   .hero-photo { max-width: 550px; }
   .category-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
@@ -399,7 +405,7 @@ footer nav a:hover { text-decoration: underline; }
   .nav .brand img { width: 35px; height: 35px; }
   .nav .brand { gap: 7px; }
   .nav .brand span { font-size: 17px; }
-  .hero h1 { font-size: 15vw; }
+  .hero h1 { font-size: clamp(35px, 12.3vw, 44px); }
   .hero .btn { padding-inline: 14px; }
 }
 
