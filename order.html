@@ -8,52 +8,59 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="img/logo.jpg">
 <link rel="stylesheet" href="css/site.css">
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
-    <nav class="links" aria-label="Main"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html" class="on" aria-current="page">Order</a></nav>
-    <a class="btn btn-dark" href="order.html">Order</a>
+    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" width="42" height="42" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
+    <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="work.html">Gallery</a><a href="about.html">Our story</a></nav>
+    <a class="btn btn-dark nav-order" href="order.html" aria-current="page">Order<span aria-hidden="true">→</span></a>
   </div>
-  <nav class="mnav" aria-label="Pages"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html" class="on" aria-current="page">Order</a></nav>
 </header>
 <main>
+<section class="band page-top">
+  <div class="wrap"><h1>Start an order</h1><p>Share your celebration details, then continue on WhatsApp to check availability and get a quote.</p></div>
+</section>
 <section class="band order" id="order">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">How to order</span>
-      <h2>Three steps</h2>
-      <ol class="steps">
-        <li><span class="n">i.</span><div><h3>Send the details</h3><p>Date, number of guests, flavour, and a theme or reference photo.</p></div></li>
-        <li><span class="n">ii.</span><div><h3>Agree the design</h3><p>Size, finish and price are confirmed before your date is booked.</p></div></li>
-        <li><span class="n">iii.</span><div><h3>Collect</h3><p>Pickup in Osogbo; ask about delivery. Book tiered cakes early.</p></div></li>
-      </ol>
-    </div>
-    <form class="form" id="f" novalidate>
-      <h3>Start an order</h3>
-      <p class="sub">Opens WhatsApp with your message filled in.</p>
+  <div class="wrap order-layout">
+    <form class="form" id="f" novalidate aria-labelledby="form-title">
+      <h2 id="form-title">Your order details</h2>
+      <p class="sub">Fill in what you know. You can add a reference photo in WhatsApp.</p>
       <div class="row">
-        <label for="nm">Name<input id="nm" placeholder="Aisha"></label>
+        <label for="nm">Name<input id="nm" autocomplete="name" placeholder="Your name"></label>
         <label for="dt">Date needed<input id="dt" type="date"></label>
       </div>
       <div class="row">
-        <label for="it">Order<select id="it"><option>Birthday cake</option><option>Tiered or wedding cake</option><option>Themed or custom cake</option><option>Pastries</option><option>Milky doughnuts</option><option>Cupcakes</option><option>Chin chin</option><option>Small chops tray</option><option>Surprise package</option></select></label>
-        <label for="ppl">Guests<input id="ppl" inputmode="numeric" placeholder="30"></label>
+        <label for="it">What would you like?<select id="it">
+          <optgroup label="Cakes"><option>Birthday cake</option><option>Tiered or wedding cake</option><option>Themed or custom cake</option><option>Wafer-paper cakes</option><option>Drip cakes</option><option>Pearl and gold</option><option>Loaf cakes</option></optgroup>
+          <optgroup label="Pastries"><option>Pastries</option><option>Meat pies</option><option>Milky doughnuts</option><option>Cupcakes</option><option>Chin chin</option><option>Buns</option></optgroup>
+          <optgroup label="Small chops"><option>Small chops tray</option><option>Puff-puff</option><option>Samosa</option><option>Spring rolls</option></optgroup>
+          <option>Surprise package</option>
+        </select></label>
+        <label for="ppl">Guests or servings<input id="ppl" inputmode="numeric" placeholder="e.g. 30"></label>
       </div>
-      <label for="msg">Details<textarea id="msg" placeholder="Flavour, colours, theme, name on the cake"></textarea></label>
-      <a class="btn btn-dark" id="send" href="https://wa.me/2348119858053" target="_blank" rel="noopener">Send on WhatsApp</a>
-      <p class="small">Or call 0811 985 8053</p>
+      <label for="msg">Order notes<textarea id="msg" placeholder="Flavour, colours, theme or name on the cake"></textarea></label>
+      <a class="btn btn-dark" id="send" href="https://wa.me/2348119858053" target="_blank" rel="noopener">Continue to WhatsApp<span aria-hidden="true">↗</span></a>
+      <p class="small">Prefer to call? <a href="tel:+2348119858053">0811 985 8053</a></p>
     </form>
+    <aside class="order-guide" aria-labelledby="order-guide-title">
+      <h2 id="order-guide-title">What happens next</h2>
+      <ol class="steps">
+        <li><div><h3>Send your details</h3><p>Open WhatsApp with your details filled in. Review the message before sending it.</p></div></li>
+        <li><div><h3>Confirm the order</h3><p>Beeroh confirms availability, size, finish and price before your date is booked.</p></div></li>
+        <li><div><h3>Arrange pickup</h3><p>Collect in Osogbo or ask about delivery. If you need a tiered cake, get in touch early.</p></div></li>
+      </ol>
+    </aside>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/logo.jpg" alt="" loading="lazy"><span>Beeroh Cakes &amp; Surprise</span></a>
-    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
+    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Gallery</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
     <span>Osogbo, Osun State &middot; &copy; <span id="yr"></span></span>
   </div>
 </footer>

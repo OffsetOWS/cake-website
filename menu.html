@@ -8,25 +8,44 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="img/logo.jpg">
 <link rel="stylesheet" href="css/site.css">
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
-    <nav class="links" aria-label="Main"><a href="menu.html" class="on" aria-current="page">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a></nav>
-    <a class="btn btn-dark" href="order.html">Order</a>
+    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" width="42" height="42" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
+    <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a><a href="work.html">Gallery</a><a href="about.html">Our story</a></nav>
+    <a class="btn btn-dark nav-order" href="order.html">Order<span aria-hidden="true">→</span></a>
   </div>
-  <nav class="mnav" aria-label="Pages"><a href="index.html">Home</a><a href="menu.html" class="on" aria-current="page">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a></nav>
 </header>
 <main>
-<section class="band page-top"><div class="wrap"><span class="eyebrow">The menu</span><h1>What we make</h1><p>Cakes finished to your theme, pastries boxed for gifts and offices, and small chops in party trays. Tap an item to see its photo.</p></div></section>
-<section class="band rule" id="menu">
+<section class="band page-top">
   <div class="wrap">
-    
-    <div class="cards" id="cards"></div>
-    <p class="note">Tap an item or use the arrows to see photos. Item list to be confirmed with Beeroh. Prices depend on size and finish; send a message for a quote.</p>
+    <h1>The menu</h1>
+    <p>Browse cakes, pastries and small chops. Beeroh confirms availability and pricing for your order on WhatsApp.</p>
+    <nav class="menu-nav" aria-label="Menu categories"><a href="#cakes">Custom cakes</a><a href="#pastries">Pastries</a><a href="#small-chops">Small chops</a></nav>
+  </div>
+</section>
+<section class="band menu-list" id="menu" aria-label="Menu items">
+  <div class="wrap">
+    <section class="menu-group" id="cakes" aria-labelledby="cakes-title">
+      <h2 id="cakes-title">Custom cakes</h2>
+      <p>Buttercream, fondant and wafer-paper finishes, made to your theme.</p>
+      <div class="menu-grid"></div>
+    </section>
+    <section class="menu-group" id="pastries" aria-labelledby="pastries-title">
+      <h2 id="pastries-title">Pastries</h2>
+      <p>Sweet and savoury treats for gifts, gatherings and the office.</p>
+      <div class="menu-grid"></div>
+    </section>
+    <section class="menu-group" id="small-chops" aria-labelledby="chops-title">
+      <h2 id="chops-title">Small chops</h2>
+      <p>Puff-puff, samosas, spring rolls and mixed trays for gatherings.</p>
+      <div class="menu-grid"></div>
+    </section>
+    <noscript><p><a class="link" href="https://wa.me/2348119858053">Ask Beeroh for the menu on WhatsApp</a></p></noscript>
   </div>
 </section>
 </main>
@@ -41,7 +60,7 @@
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/logo.jpg" alt="" loading="lazy"><span>Beeroh Cakes &amp; Surprise</span></a>
-    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
+    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Gallery</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
     <span>Osogbo, Osun State &middot; &copy; <span id="yr"></span></span>
   </div>
 </footer>

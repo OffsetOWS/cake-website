@@ -8,55 +8,63 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="img/logo.jpg">
 <link rel="stylesheet" href="css/site.css">
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
-    <nav class="links" aria-label="Main"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a></nav>
-    <a class="btn btn-dark" href="order.html">Order</a>
+    <a class="brand" href="index.html" aria-label="Beeroh Cakes and Surprise, home"><img src="img/logo.jpg" width="42" height="42" alt=""><span>Beeroh Cakes &amp; Surprise</span></a>
+    <nav class="links" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="work.html">Gallery</a><a href="about.html">Our story</a></nav>
+    <a class="btn btn-dark nav-order" href="order.html">Order<span aria-hidden="true">→</span></a>
   </div>
-  <nav class="mnav" aria-label="Pages"><a href="index.html" class="on" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a></nav>
 </header>
 <main>
 <section class="hero" id="top">
-  <div class="bgshow" aria-hidden="true"><img src="img/gold.jpg" alt="" fetchpriority="high" style="animation-delay:0s"><img data-src="img/wafer.jpg" alt="" style="animation-delay:6s"><img data-src="img/drip.jpg" alt="" style="animation-delay:12s"><img data-src="img/pearl.jpg" alt="" style="animation-delay:18s"><img data-src="img/chef.jpg" alt="" style="animation-delay:24s"></div>
-  <div class="wash"></div>
-  <div class="wrap in">
-    <span class="eyebrow">Osogbo, Osun State</span>
-    <h1>Cakes, made by hand</h1>
-    <p>Buttercream ridges, wafer-paper ruffles and tall fondant tiers, plus pastries and small chops for the table. Every order is planned with you and baked to your date.</p>
-    <div class="cta">
-      <a class="btn btn-dark" href="order.html">Start an order</a>
-      <a class="btn btn-light" href="menu.html">View menu</a>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <span class="eyebrow">Made in Osogbo, Osun State</span>
+      <h1>Cakes made <em>for your day.</em></h1>
+      <p>Custom cakes, pastries and small chops for birthdays, weddings and celebrations in Osogbo.</p>
+      <div class="cta">
+        <a class="btn btn-dark" href="order.html">Start an order<span aria-hidden="true">→</span></a>
+        <a class="btn btn-light" href="menu.html">View the menu</a>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="img/gold.jpg" width="1000" height="1333" fetchpriority="high" alt="White buttercream birthday cake decorated with gold butterflies and spheres"></div>
+  </div>
+</section>
+<section class="band categories" aria-labelledby="categories-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="categories-title">What we make</h2><a class="link" href="menu.html">See the full menu <span aria-hidden="true">→</span></a></div>
+    <div class="category-grid">
+      <a class="category" href="menu.html#cakes"><img src="img/pearl.jpg" alt="" loading="lazy"><div><h3>Custom cakes</h3><p>Birthday cakes, wedding tiers and designs made to your theme.</p></div><span class="category-arrow" aria-hidden="true">→</span></a>
+      <a class="category" href="menu.html#pastries"><img src="img/milky.jpg" alt="" loading="lazy"><div><h3>Pastries</h3><p>Milky doughnuts, cupcakes and other treats to share.</p></div><span class="category-arrow" aria-hidden="true">→</span></a>
+      <a class="category" href="menu.html#small-chops"><img src="img/chops.jpg" alt="" loading="lazy"><div><h3>Small chops</h3><p>Puff-puff, samosas and spring rolls for the party table.</p></div><span class="category-arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
-<section class="band explore rule">
+<section class="band work featured" aria-labelledby="featured-title">
   <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Explore</span><h2>Have a look around</h2></div></div>
-    <div class="grid3">
-      <a class="tile" href="menu.html"><span class="ph"><img src="img/drip.jpg" alt="" loading="lazy"></span><div><h3>Menu</h3><p>Cakes, pastries and small chops, with photos of each.</p><span class="link">See the menu</span></div></a>
-      <a class="tile" href="work.html"><span class="ph"><img src="img/pearl.jpg" alt="" loading="lazy"></span><div><h3>Our work</h3><p>Recent cakes from the kitchen, from wafer paper to five tiers.</p><span class="link">View the gallery</span></div></a>
-      <a class="tile" href="about.html"><span class="ph"><img src="img/owner.jpg" alt="" loading="lazy" style="object-position:top"></span><div><h3>Our story</h3><p>Meet Beeroh, founder and baker, and what drives every order.</p><span class="link">Read our story</span></div></a>
-    </div>
+    <div class="sec-head"><h2 id="featured-title">Recent creations</h2><a class="link" href="work.html">View the gallery <span aria-hidden="true">→</span></a></div>
+    <div class="grid" id="grid" data-featured="wafer drip chef"></div>
   </div>
 </section>
 </main>
 <section class="band close">
-  <span class="eyebrow">Planning a celebration</span>
-  <h2>Book your date</h2>
+  <h2>Have a date in mind?</h2>
+  <p>Tell Beeroh what you’re planning and check availability.</p>
   <div class="cta">
-    <a class="btn btn-dark" href="https://wa.me/2348119858053" target="_blank" rel="noopener">Message on WhatsApp</a>
-    <a class="btn btn-light" href="tel:+2348119858053">Call 0811 985 8053</a>
+    <a class="btn btn-dark" href="order.html">Start an order<span aria-hidden="true">→</span></a>
+    <a class="btn btn-light" href="https://wa.me/2348119858053" target="_blank" rel="noopener">Message on WhatsApp</a>
   </div>
+  <p class="small"><a href="tel:+2348119858053">Call 0811 985 8053</a></p>
 </section>
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/logo.jpg" alt="" loading="lazy"><span>Beeroh Cakes &amp; Surprise</span></a>
-    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Work</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
+    <nav aria-label="Footer"><a href="menu.html">Menu</a><a href="work.html">Gallery</a><a href="about.html">Our story</a><a href="order.html">Order</a><a href="https://www.tiktok.com/@beerohcakes_nd_surprise" target="_blank" rel="noopener">TikTok</a></nav>
     <span>Osogbo, Osun State &middot; &copy; <span id="yr"></span></span>
   </div>
 </footer>
