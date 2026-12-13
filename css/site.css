@@ -399,7 +399,7 @@ footer nav a:hover { text-decoration: underline; }
   .nav .brand img { width: 35px; height: 35px; }
   .nav .brand { gap: 7px; }
   .nav .brand span { font-size: 17px; }
-  .hero h1 { font-size: 56px; }
+  .hero h1 { font-size: 15vw; }
   .hero .btn { padding-inline: 14px; }
 }
 
